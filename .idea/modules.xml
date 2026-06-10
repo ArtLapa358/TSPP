@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/FirstProgramm.iml" filepath="$PROJECT_DIR$/FirstProgramm.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/TSPP_Library.iml" filepath="$PROJECT_DIR$/TSPP_Library.iml" />
+>>>>>>> feature/diff-classes
     </modules>
   </component>
 </project>
